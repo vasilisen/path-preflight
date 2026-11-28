@@ -1,0 +1,2 @@
+# The example listing relies on its exact bytes, including a trailing space.
+examples/messy-list.txt -text

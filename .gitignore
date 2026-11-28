@@ -1,0 +1,59 @@
+# Rules are applied in order and the last match wins.
+
+# Output of the tool itself (plans, journals, reports). It can contain client file names.
+# Files saved under other names are not matched, so keep real client output outside the repository.
+plan.json
+*-plan.json
+audit.csv
+audit.json
+*-audit.csv
+*-audit.json
+report.csv
+report.json
+*-report.csv
+*-report.json
+*.jsonl
+
+# Sample data is always tracked.
+!examples/**
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Build output and packaging
+/build/
+/dist/
+*.egg-info/
+*.egg
+*.whl
+.eggs/
+
+# Virtual environments and dependencies
+.venv/
+/venv/
+/env/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/

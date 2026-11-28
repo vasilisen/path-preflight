@@ -1,0 +1,7 @@
+Docs/Report.txt
+Docs/report.txt
+Docs/report_2.txt
+Docs/a:b.txt
+Docs/a_b.txt
+Docs/CON.txt
+Docs/notes. 

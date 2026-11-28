@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "path-preflight"
+dynamic = ["version"]
+description = "Offline file name auditor and reversible fixer for file migrations"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+path-preflight = "path_preflight.cli:main"
+
+[tool.setuptools]
+packages = ["path_preflight"]
+
+[tool.setuptools.dynamic]
+version = { attr = "path_preflight.__version__" }
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
